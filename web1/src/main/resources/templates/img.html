@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko" xmlns:th="http://www.thymeleaf.org"> <!-- th: 문법 사용 선언 -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>img test</title>
+</head>
+<body>
+    <h1>[img test]</h1>
+    <img src="../images/jj1.jpg">
+
+
+
+
+    <!-- 클릭하면 사진 파일로 이동하는 링크 -->
+    <p><a th:href="@{/images/jj1.jpg}">사진 </a> </p>
+    <!-- 화면에 사진을 바로 표시 (static/images 폴더의 파일) -->
+    <p><img th:src="@{/images/jj1.jpg}" alt="사진 1" width="300"></p>
+    <p><img th:src="@{/images/jj2.png}" alt="사진 2" width="300"></p>
+</body>
+</html>

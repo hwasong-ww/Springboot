@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css기초</title>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- 스타일 정의 -->
+    <style>
+        /* CSS 주석*/
+        h1{
+            color: rgb(34, 174, 36); /* 글자색 */
+            background-color: rgb(255, 255, 0);/* 배경색 */
+            font-size: 30px;/* 글자크기 */
+            text-align: center;/* 글자정렬 */
+            width: 100%;/* 가로길이 */
+            height: 100px;/* 세로길이 */
+            border: 1px solid rgb(0, 0, 0);/*선(굵기, 모양, 색 ) */
+        }
+        h2{
+            color:red;
+
+        }
+
+        p{
+            color:blue;
+        }
+        .greentext{
+            color:green;
+        }
+        #tex1{
+            color:orange;
+        }
+        div p{color:gray; } /* 자손 선택자*/
+        div>p {color:purple;} /* 자식 선택자 */
+
+        input[type=text]{background-color:yellow;} /* 속성 선택자 */
+        
+        a:hover {color:orange;text-decoration: none;} /* 가상 선택자 */
+        a:active {color:red; text-decoration: underline;} /* 가상 선택자 */
+        a:visited {color:black;} /* 가상 선택자 */
+
+    </style>
+</head>
+<body class="cssbasic">
+    <h1>[ CSS 기초 선택자]</h1>
+    <h2>CSS 선택자</h2>
+
+    <p>태그 사용 문자열</p>
+    <p class="greentext">p 태그 사용한 문자열</p>
+    <p class=" greentext largetext">p 태그 사용한 문자열</p>
+    <p id="tex1">p 태그 사용한 문자열</p>
+
+    <div>
+        <p>div 태그 안의 p태그</p>
+        <p>div 태그 안의 p태그</p>
+        <blockquote>
+            <p>blockquote 태그 안의 p태그</p>
+            <p>blockquote 태그 안의 p태그</p>
+        </blockquote>
+    </div>
+    <p><input type="text"></p>
+    <p><input type="password"></p>
+    <p> <a href="https://google.com">링크</a> </p>
+</body>
+</html>

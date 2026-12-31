@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From 연습</title>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<!--http://127.0.0.1:5500/HTML/test?
+name=%E3%85%87%E3%85%87%E3%85%87%E3%85%87&pw=%E3%84%B9ffffffff
+이렇게 넘어감 
+-->
+<body class="from">
+    <h1>From Tag 연습</h1>
+    <form action="test" method="post">
+        이름<input type="text" name="name"><br>
+        비밀번호 <input type="password" name="pw" placeholder="비밀번호를 입력하세요"><br>
+        광고메일수신<input type="checkbox" name="mail" readonly> 받겠습니다. <br>
+        성별 <input type="radio" name="gender" value="남자"> 남자
+            <input type="radio" name="gender" value="여자"> 여자 <br>
+        전화번호
+            통신사 <input type="radio" name="com" value="KT">KT
+            <input type="radio" name="com" value="SKT">SKT
+            <input type="radio" name="com" value="LGU+">LGU+ <br>
+        생일 <input type="date" name="birth"><br>
+        수량 <input type="number" name="count" min="1" max="10"><br>
+            <input type="range" name="range" min="1" max="100"><br>
+        날짜 <input type="date" name="date"><br>
+            <input type="month" name="month"><br>
+            <input type="week" name="week"><br>
+        시간 <input type="time" name="time"><br>
+        버튼 <input type="image" src="../images/icon.png" width="50px" height="50px"><br><br>
+        파일 <input type="file" name="file"><br><br>
+
+        여러줄 입력 <textarea name="memo" cols="50" rows="5"></textarea><br><br>
+        선택 <select name="select" size="4">
+            <option value="1">1번</option>
+            <option value="2">2번</option>
+            <option value="3">3번</option>
+            <option value="4">4번</option>
+            <option value="5">5번</option>
+            <option value="6">6번</option>
+            <option value="7">7번</option>
+        </select><br><br>
+        <input type="reset" value="초기화" ><br>
+        <input type="submit" value="전송"><br>
+        <input type="button" value="버튼"><br>
+        <button>그냥 버튼</button><br>
+        <button type="submit">전송 버튼</button><br>
+        <button type="reset">다시쓰기 </button><br>
+    
+    
+    </form>
+
+
+</body>
+</html>

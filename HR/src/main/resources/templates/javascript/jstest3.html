@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전역변수,배열, 범용객체</title>
+    <script>
+        function add(){
+            let n=0;
+            n++;
+            console.log(n);
+
+        }
+        function array1(){
+            let a = [10,20,30];
+            let b=[];
+            let c= new Array();
+            let d=new Array(5);
+            console.log(a);
+            console.log(a[0]);
+            a[0]=100;
+            console.log(a);
+            a.push(99);
+            let e= a.pop(a);
+            console.log(a);
+            console.log(a.indexOf(30)); //인덱스 검색
+            console.log(a.includes(30)); //값의 존재 여부 확인 T/F
+            console.log(a.length);
+
+            for(let i=0;i<a.length;i++){
+                console.log(i,"번째",a[i]);
+
+            }
+            for(let n of a){
+                console.log(n);
+
+            }
+
+
+        }
+
+        function strtest(){
+            let s = "javascript";
+            console.log(s.length);//문자열길이
+            console.log(s.toLowerCase());//소문자로 변환
+            console.log(s.substring(4,7));//4~6까지 인덱스 추출
+            console.log(s.indexOf("s"));//s의 첫번째 인덱스 반환
+            console.log(s.replace("java","type"));//문자열 치환 typescript
+            console.log(s.split("a"));//a를 기준으로 문자열 분리(배열)
+            console.log(s.trim()); //앞뒤 공백제거 
+        }
+
+        function dateTest(){
+            let d =new Date();
+            //현재 페이지의 아이디가 clock인 곳에 년 월 일 시 분 초 출력
+            let output= document.getElementById('clock');
+            let str=`${d.getFullYear()}년
+                     ${d.getMonth()+1}월 ${d.getDate()}일
+                     ${d.getHours()}시 ${d.getMinutes()}분 
+                     ${d.getSeconds()}초`;
+            output.innerHTML = str; // 화면에 출력
+
+        }
+        let c= null;
+        function start(){
+            c= setInterval(dateTest,1000);
+            
+        }
+
+        function stop(){
+            clearInterval(c);
+        }
+    </script>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="jstest3">
+    <h1>[전역변수,배열, 범용객체]</h1>
+    <p><a href="javascript:add()">더하기 테스트</a></p>
+    <p><a href="javascript:array1()">배열테스트</a></p>
+    <p><a href="javascript:strtest()">문자열 테스트</a></p>
+    <p><a href="javascript:dateTest()">날짜 시간  테스트</a></p>
+    <p id="clock"></p>
+    <p><button onclick="start()">시계 start</button></p>
+    <p><button onclick="stop()">시계 stop</button></p>
+
+
+
+
+
+</body>
+</html>

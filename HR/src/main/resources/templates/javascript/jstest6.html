@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 스토리지</title>
+    <script>
+        window.onload=function(){
+            // localStorage sessionStorage = 저장공간 
+            let cnt1 = Number(localStorage.getItem('cnt1')) +1;
+            let cnt2 = Number(sessionStorage.getItem('cnt2')) +1;
+            document.getElementById('cnt1').innerHTML=cnt1;
+            document.getElementById('cnt2').innerHTML=cnt2;
+
+            localStorage.setItem('cnt1',cnt1);
+            sessionStorage.setItem('cnt2',cnt2);
+        }
+    </script>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="jstest6">
+    <h1>방문 횟수 카운트</h1>
+    <p id="cnt1">0</p>
+    <p id="cnt2">0</p>
+    
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>변수, 함수, 연산자</title>
+    <script>
+        //출력
+        function output(){
+            alert("알림");
+            confirm("선택");
+            prompt("입력");
+            console.log("콘솔에 출력");
+            document.write("body에 출력")
+        }
+
+        //변수선언과 연산 (let,var,const)
+        function var1(){
+            let a=1;
+            let b=2;
+            let c=a+b;
+            console.log("c=",c);
+            let d= a>=1&& a<=5 && b%2==0;
+            console.log ("d=",d);
+
+            a= prompt("정수를 입력하세요");
+            b= prompt("정수를입력하세요");
+            c=parseInt(a)+Number(b);
+            console.log ("c=",c)
+
+            
+        }
+
+        function var2(){
+            let a= 10;
+            let b="12.4";
+            let c="abcd";
+
+            console.log(typeof(a));
+            console.log(a+b);
+            console.log(a+Number(b));
+            console.log(isNaN(a));
+            console.log(isNaN(""));
+            console.log(isNaN(null));
+            console.log();
+        }
+
+        function parameter(x, y){
+            let s = x+y;
+            console.log(x,"+",y,"=",s);
+        }
+
+        function calc(){
+            let n1 = document.getElementById('num1').value; //문자열이 됨
+            let n2 = document.getElementById('num2').value;
+            let res= Number(n1)+Number(n2);
+            alert(res);
+            document.getElementById('num3').value=res;
+            document.getElementById('res').innerHTML=res;
+            document.getElementById('res').innerHTML='<b>'+res+'</b>';
+
+            document.getElementById('res').innerHTML=
+            '<table border="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
+
+            let str ='<table border="1"><tr><td>답</td><td>'+res+'</td></tr></table>';
+            document.getElementById('res').innerHTML=str;
+            
+
+        }
+    </script>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="jstest2">
+    <h1>
+        [변수, 함수, 연산자 ]
+    </h1>
+    <p>
+        <a href="javascript:output()">
+            출력 함수들
+        </a>
+    </p>
+
+    <p>
+        <a href="javascript:var1()">변수 선언과 연산
+        
+        </a>
+    </p>
+
+    <p>
+        <a href="javascript:var2()"> 자료형
+        
+        </a>
+    </p>
+
+    <p>
+        <a href="javascript:parameter(10,20)">계산1
+        
+        </a>
+    </p>
+     <p>
+        <a href="javascript:calc()">
+            계산2
+        </a>
+    </p>
+    <p>
+        <input type="text" id="num1">
+        <input type="text" id="num2">
+        <input type="text" id="num3" readonly>
+    </p>
+    <div id="res"></div>
+    
+</body>
+</html>

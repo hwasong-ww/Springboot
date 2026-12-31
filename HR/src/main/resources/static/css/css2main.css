@@ -1,0 +1,48 @@
+ p{color:black;}
+        #text1{color:red;}
+        #text2{color:blue;}
+        #large{font-size:25px;}
+    h2.text1{color:green;}
+        #special{color:purple;}
+
+    div.box1 p{color:orange;}
+    div.box1 section p{color:blue;}
+    div.box1 blockquote p{color:brown;}
+
+    div.box2 p{color:green;}
+    div.box2 div p{color:gray;}
+    div.box2 div #point{color:purple;}
+
+    input[type=text]{background-color:blue;}
+    input[type=text][name=user]{background-color:red;}
+
+    input[type=button]{background-color:green; }
+     input[type=submit]{background-color:purple;}
+    input[type=reset]{background-color:orange;}
+
+    /*  글꼴    */
+    @font-face {
+        font-family: 'CustomFont';
+        src: url('../font/HEEJOY-1.002/fonts/HEEJOY-Light.ttf') format('truetype');
+    }
+    #text2{
+        font-family: 'CustomFont';
+         font-size: 16px;
+    }
+    table.table1{
+        border: 1px solid black;
+        width: calc(100% - 40px);
+        border-collapse: collapse; /*셀사이의 간격 없이 선 표현*/
+        margin: 20px; /*바깥여백*/
+
+    }
+    table.table1 td{
+        border: 1px solid blueviolet;
+        padding: 10px;/*안쪽 여백*/
+
+    }
+    table.table1 td:hover{
+        background-color: aquamarine;
+        
+    }
+

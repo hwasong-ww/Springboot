@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>반복문 스트링 읽기 예제</title>
+    <script>
+        //주민등록번호를 맞게 입력했는지 확인 
+        //생일과 나이를 계산 
+        function autoHyphen(){
+            let input = document.getElementById('num');
+            let s = input.value;
+            s = s.replaceAll("-", ""); // 기존 하이픈 제거
+
+            if(s.length >=6 ){
+                 s= s.substring(0,6)+"-"+s.substring(6,13);
+                 //변경된 부분을 다시 s에 저장해줘야함 
+            }
+            input.value=s; //수정한거 다시 넣음
+
+        }
+
+        function age(){
+            let s= document.getElementById('num').value;
+
+            if(s.length !=14){
+                alert("다시 입력하세요");
+                return;
+            }
+
+            let front =s.substring(0,6);
+            let back=s.slice(-7);
+
+            let y= Number(front.substring(0,2));
+            let m= Number(front.substring(2,4));
+            let d= Number(front.substring(4,6));
+
+            let n= Number(back.substring(0,1));//19 or 20
+
+            if (n==1||n==2){
+                y+=1900;
+            }
+            else if(n==3||n==4){
+                y+=2000;
+            }
+            else{
+                alert("지원하지 않는 주민등록번호입니다.");
+                return;
+
+            }
+
+            let a =new Date().getFullYear()-y;
+            let str = `${y}년 ${m}월 ${d}일생, ${a}세`;
+
+            alert(str);
+
+
+        }
+
+
+    </script>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="jstestex">
+    <h1>예제</h1>
+    주민등록번호<input type="text" id="num" maxlength="14" oninput="autoHyphen()">
+    <button onclick="age()">나이계산</button>
+   
+    
+</body>
+</html>

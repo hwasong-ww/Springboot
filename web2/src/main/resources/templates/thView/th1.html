@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <h1>[타임리프 문법 1]</h1>
+    <h4>*값 출력</h4>
+    <p>인라인 값 출력</p>
+    [[${str}]]
+    <p>th:text 사용</p>
+    <p th:text="${str}">이곳에 내용 출력</p>
+    <p>th:ㅕtext 사용</p>
+    <p th:utext="${str}">이곳에 내용 출력</p>
+
+    <p>연산자</p>
+    <p th:text="${number}"></p>
+    <p th:text="${number+1}"></p>
+    <p th:text="${number>100}"></p>
+    <p th:text="${number}"></p>
+
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>계산기ver1</title>
+    <script>
+        function clac(){
+            let n1 = document.getElementById('num1').value; //문자열이 됨
+            let n2 = document.getElementById('num2').value;
+            let op= document.getElementById('op').value;
+            let res;
+            
+        
+        if (op == '+') {
+                res = Number(n1) + Number(n2);
+            } else if (op == '-') {
+                res = Number(n1) - Number(n2);
+            } else if (op == '*') {
+                res = Number(n1) * Number(n2);
+            } else if (op == '/') {
+                if (Number(n2) == 0) {
+                    res = '0으로 나눌 수 없음';              //0으로 나누기 방지
+                } else {
+                    res = Number(n1) / Number(n2);
+                }
+            }
+
+
+                                            
+            document.getElementById('result').value = res;  //결과칸에도 표시
+        }
+    </script>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="clacex">
+    <h1>[계산기]</h1>
+
+    <input type="text" id="num1">
+
+    <select id="op">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+    </select>
+
+    <input type="text" id="num2">
+    <button onclick="clac()">=</button>
+    <input type="text" id="result"  readonly>
+</body>
+</html>

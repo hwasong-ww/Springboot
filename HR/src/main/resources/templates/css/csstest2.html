@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS 선택자 연습</title>
+    <!-- 신문지 디자인 연결 -->
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        p{color:black;}
+        .text1{color:red;}
+        .text2{color:blue;}
+        .large{font-size:25px;}
+        h2.text1{color:green;}
+        #special{color:purple;}
+
+        div.box1 p{color:orange;}
+        div.box1 section p{color:blue;}
+        div.box1 blockquote p{color:brown;}
+
+        div.box2 p{color:green;}
+        div.box2 div p{color:gray;}
+        div.box2 div #point{color:purple;}
+
+        input[type=text]{background-color:blue;}
+        input[type=text][name=user]{background-color:red;}
+
+        input[type=button]{background-color:green; }
+        input[type=submit]{background-color:purple;}
+        input[type=reset]{background-color:orange;}
+    </style>
+</head>
+<body class="csstest2">
+    <h1>CSS 선택자 연습</h1>
+
+    <p>검정색</p>
+    <p class="text1">빨간색</p>
+    <p class="text2">파란색</p>
+    <p class="text1 large">빨간색, 25px</p>
+    <h2 class="text1">초록색</h2>
+    <p id="special">보라색</p>
+
+    <div class="box1">
+        <p>주황색</p>
+        <p>주황색</p>
+
+        <section>
+            <p>파란색</p>
+            <p>파란색</p>
+        </section>
+
+        <blockquote>
+            <p>갈색</p>
+        </blockquote>
+    </div>
+
+    <div class="box2">
+        <p>초록색</p>
+        <p class="text1">빨간색</p>
+
+        <div>
+            <p>회색</p>
+            <p id="point">보라색</p>
+        </div>
+    </div>
+
+    <p>
+        <input type="text" value="파란색">
+        <input type="text" value="빨간색" name="user">
+    </p>
+
+    <p>
+        <input type="button" value="초록색">
+        <input type="submit" value="보라색">
+        <input type="reset" value="주황색">
+    </p>
+</body>
+</html>

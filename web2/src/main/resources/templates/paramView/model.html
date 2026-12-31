@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Model Test</title>
+</head>
+<body>
+    <h1>Model Test</h1>
+    <p>Controller에서 Model에 저장한 값 사용</p>
+    <!--/* th:text : 태그 안의 내용을 값으로 바꿈. marquee 태그가 글자 그대로 보임 */-->
+    <p th:text="${str}"></p>
+    <!--/* 대괄호 두 개 : th:text와 결과가 같음. 문장 중간에 값을 넣을 때 편함 */-->
+    <P>[[${str}]]</P>
+    <!--/* th:utext : 값을 HTML로 해석해서 글자가 움직임. 사용자가 입력한 값에는 쓰지 말 것 */-->
+    <p th:utext="${str}"></p>
+    <!--/* 대괄호와 소괄호 : th:utext와 결과가 같음 */-->
+    <p>[(${str})]</p>
+</body>
+</html>
